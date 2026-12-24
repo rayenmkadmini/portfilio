@@ -1,0 +1,46 @@
+{
+  "hero": {
+    "title": "CV / Curriculum Vitae",
+    "subtitle": "Téléchargez mon CV ou consultez mon profil professionnel en ligne"
+  },
+  "download": {
+    "title": "Télécharger le CV PDF",
+    "description": "Obtenez tous les détails de mon expérience, compétences et formation dans un format PDF épuré.",
+    "button": "Télécharger le CV (PDF)"
+  },
+  "linkedin": {
+    "title": "Voir sur LinkedIn",
+    "description": "Consultez mon historique professionnel complet, recommandations et connections.",
+    "button": "Voir le profil LinkedIn"
+  },
+  "github": {
+    "title": "Voir sur GitHub",
+    "description": "Explorez mes projets open source, contributions et exemples de code.",
+    "button": "Voir le profil GitHub"
+  },
+  "summary": {
+    "title": "Résumé Rapide",
+    "experience": "Expérience",
+    "coreSkills": "Compétences Clés",
+    "highlightedProjects": "Projets En Vedette",
+    "experienceItems": [
+      "Fondateur & CEO de NUQYAN (2023–présent)",
+      "Développeur Full-Stack Senior (2020–2022)",
+      "Lead Designer Graphique (2018–2020)"
+    ],
+    "skillItems": [
+      "React, Next.js, TypeScript",
+      "Node.js, Python, PostgreSQL",
+      "AWS, Docker, CI/CD",
+      "Intégration IA/ML, n8n",
+      "Figma, Adobe Creative Suite"
+    ],
+    "projectItems": [
+      "NUQYAN — Agence Digitale & Plateforme Tech",
+      "DARKGYM — Système de Gestion de Salle de Sport",
+      "HAJJI SHOWROOM ERP — Gestion Entreprise",
+      "SMART TATAOUINE — Concept de Ville Intelligente",
+      "BAC AI STUDIO — IA Éducative"
+    ]
+  }
+}

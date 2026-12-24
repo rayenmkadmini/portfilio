@@ -1,0 +1,19 @@
+{
+  "hero": {
+    "title": "Outils",
+    "subtitle": "Les outils, le matériel et les logiciels que j'utilise quotidiennement pour construire des produits"
+  },
+  "categoryDescription": "Le {category} qui alimente mon flux de travail quotidien",
+  "viewDetails": "Voir les détails",
+  "dotfiles": {
+    "title": "Dotfiles & Config",
+    "description": "Ma configuration d'environnement de développement, partagée publiquement pour référence",
+    "button": "Voir sur GitHub"
+  },
+  "categories": {
+    "hardware": "Matériel",
+    "software": "Logiciel",
+    "stack": "Stack de Développement",
+    "essentials": "Essentiels Quotidiens"
+  }
+}

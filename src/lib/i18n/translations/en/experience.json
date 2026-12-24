@@ -1,0 +1,33 @@
+{
+  "hero": {
+    "title": "Experience",
+    "subtitle": "My professional journey so far"
+  },
+  "timeline": {
+    "present": "Present",
+    "duration": "{start} — {end}",
+    "current": "{start} — Present",
+    "achievements": "Key Achievements",
+    "technologies": "Technologies",
+    "viewDetails": "View Details"
+  },
+  "categories": {
+    "full-time": "Full-time",
+    "freelance": "Freelance",
+    "founder": "Founder",
+    "internship": "Internship",
+    "volunteer": "Volunteer"
+  },
+  "currentRole": {
+    "label": "Current Role",
+    "company": "NUQYAN",
+    "position": "Founder & CEO",
+    "description": "Leading a digital agency and technology platform building custom software solutions for businesses across industries."
+  },
+  "stats": {
+    "totalYears": "Years of Experience",
+    "companies": "Companies",
+    "projects": "Projects Delivered",
+    "roles": "Roles Held"
+  }
+}

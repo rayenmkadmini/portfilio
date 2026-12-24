@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "title": "المشاريع",
+    "subtitle": "مجموعة مختارة من أعمالي المهنية"
+  },
+  "filters": {
+    "all": "جميع المشاريع",
+    "categories": {
+      "web-app": "تطبيقات الويب",
+      "mobile-app": "تطبيقات الجوال",
+      "desktop-app": "تطبيقات سطح المكتب",
+      "api": "APIs والخلفيات",
+      "ai-ml": "الذكاء الاصطناعي والتعلم الآلي",
+      "design": "التصميم والعلامة التجارية",
+      "automation": "الأتمتة",
+      "business-software": "برمجيات الأعمال",
+      "open-source": "المصادر المفتوحة"
+    },
+    "statuses": {
+      "completed": "مكتمل",
+      "in-progress": "قيد التنفيذ",
+      "planned": "مخطط",
+      "archived": "مؤرشف"
+    },
+    "clear": "مسح الفلاتر",
+    "results": "تم العثور على {count} مشروع(ات)"
+  },
+  "projectCard": {
+    "viewDetails": "عرض التفاصيل",
+    "technologies": "التقنيات",
+    "status": "الحالة",
+    "category": "الفئة",
+    "liveDemo": "عرض مباشر",
+    "sourceCode": "الكود المصدري",
+    "private": "مستودع خاص"
+  },
+  "projectDetail": {
+    "overview": "نظرة عامة على المشروع",
+    "problem": "المشكلة",
+    "solution": "الحل",
+    "architecture": "الهندسة التقنية",
+    "myRole": "دوري",
+    "features": "الميزات الرئيسية",
+    "technologies": "التقنيات المستخدمة",
+    "links": "الروابط",
+    "gallery": "معرض المشروع",
+    "relatedProjects": "مشاريع ذات صلة",
+    "backToProjects": "← العودة للمشاريع",
+    "notFound": "المشروع غير موجود",
+    "notFoundDescription": "المشروع الذي تبحث عنه غير موجود أو تم حذفه."
+  },
+  "stats": {
+    "totalProjects": "إجمالي المشاريع",
+    "completed": "مكتملة",
+    "inProgress": "قيد التنفيذ",
+    "featured": "مختارة",
+    "technologies": "التقنيات"
+  }
+}

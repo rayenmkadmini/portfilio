@@ -1,0 +1,72 @@
+{
+  "hero": {
+    "title": "À Propos de Moi",
+    "subtitle": "La personne derrière le code"
+  },
+  "biography": {
+    "title": "Biographie Professionnelle",
+    "content": [
+      "Je suis Rayen Mkadmini, entrepreneur technologique et développeur full-stack basé en Tunisie. En tant que Fondateur & CEO de NUQYAN, je dirige une agence digitale et une plateforme technologique qui aide les entreprises à se transformer grâce à des solutions logicielles sur mesure.",
+      "Mon parcours dans la technologie a commencé par une passion pour le design graphique, qui a évolué vers un amour profond pour la création de logiciels fonctionnels et beaux. Cette combinaison unique de sensibilité design et d'expertise technique me permet d'aborder les problèmes de manière holistique — en considérant non seulement comment les choses fonctionnent, mais comment elles se sentent et pourquoi elles comptent.",
+      "Au fil des années, j'ai eu le privilège de travailler sur des projets variés : des systèmes de gestion de salle de sport et plateformes ERP aux concepts de ville intelligente et outils éducatifs propulsés par l'IA. Chaque projet m'a appris quelque chose de nouveau et renforcé ma conviction que la technologie doit servir les gens, pas l'inverse."
+    ]
+  },
+  "story": {
+    "title": "Mon Histoire",
+    "content": [
+      "Tout a commencé avec les pixels. En tant que designer graphique, j'étais obsédé par la perfection visuelle — typographie, théorie des couleurs, composition. Mais je heurtais constamment un mur : de beaux designs qui ne pouvaient pas prendre vie parce que je ne contrôlais pas l'implémentation.",
+      "Alors j'ai appris à coder. D'abord le frontend, puis le backend, puis les bases de données, puis l'infrastructure. Chaque couche a approfondi ma compréhension et élargi ce que je pouvais construire indépendamment.",
+      "Le tournant est venu quand j'ai réalisé que je pouvais combiner les deux mondes. Pas seulement design OU développement, mais design ET développement — plus la pensée produit, la stratégie business, et les technologies émergentes comme l'IA.",
+      "Aujourd'hui, je dirige NUQYAN, où nous construisons des logiciels sur mesure pour les entreprises qui ont besoin de plus que des solutions toutes faites. J'explore aussi l'automatisation par IA, contribue à l'open source, et repousse continuellement les limites de ce qui est possible à l'intersection de la créativité et de la technologie."
+    ]
+  },
+  "philosophy": {
+    "title": "Philosophie & Méthodologie",
+    "principles": [
+      {
+        "title": "Designer avec Intention",
+        "description": "Chaque décision — visuelle, technique, architecturale — doit avoir un but clair lié à la valeur utilisateur."
+      },
+      {
+        "title": "Livrer Itérativement",
+        "description": "La perfection est l'ennemie du fini. Construire, mesurer, apprendre et améliorer en cycles."
+      },
+      {
+        "title": "Assumer le Résultat",
+        "description": "Pas seulement le code, mais le résultat. Si ça ne marche pas pour l'utilisateur, ça ne marche pas."
+      },
+      {
+        "title": "Rester Curieux",
+        "description": "La technologie évolue vite. L'apprentissage continu n'est pas optionnel — c'est le travail."
+      },
+      {
+        "title": "La Simplicité Échelonne",
+        "description": "Les solutions complexes créent des problèmes complexes. Privilégier la technologie ennuyeuse et prouvée aux nouveaux outils brillants."
+      },
+      {
+        "title": "Construire la Confiance",
+        "description": "Avec les clients, utilisateurs et coéquipiers. Transparence, fiabilité et communication honnête sont non-négociables."
+      }
+    ]
+  },
+  "interests": {
+    "title": "Au-Delà du Code",
+    "items": [
+      "Recherche en IA & Machine Learning",
+      "Contribution open source",
+      "Écriture technique & partage de connaissances",
+      "Photographie & arts visuels",
+      "Lecture : pensée systémique, philosophie, science-fiction",
+      "Mentorat de développeurs juniors"
+    ]
+  },
+  "ambitions": {
+    "title": "Où Je Vais",
+    "content": [
+      "Faire grandir NUQYAN pour en faire un partenaire technologique de premier plan pour les entreprises innovantes au MENA et au-delà.",
+      "Construire des produits IA-natifs qui augmentent la créativité humaine plutôt que de la remplacer.",
+      "Contribuer plus substantiellement à l'open source, particulièrement dans l'outillage développeur et l'infrastructure IA.",
+      "Partager les connaissances par l'écriture, la prise de parole et le mentorat — élever les autres pendant que je grimpe."
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "app": {
+    "name": "Rayen Mkadmini",
+    "brandName": "RAYEN MKADMINI",
+    "tagline": "Fondateur & CEO de NUQYAN. Développeur Full-Stack. Passionné d'IA & Automatisation. Technologue Créatif."
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "projects": "Projets",
+    "skills": "Compétences",
+    "experience": "Expérience",
+    "services": "Services",
+    "contact": "Contact",
+    "resume": "CV",
+    "blog": "Blog",
+    "uses": "Utilise"
+  },
+  "actions": {
+    "viewProject": "Voir le projet",
+    "viewDetails": "Voir les détails",
+    "readMore": "Lire la suite",
+    "getInTouch": "Me contacter",
+    "sendMessage": "Envoyer le message",
+    "downloadCV": "Télécharger le CV",
+    "visitWebsite": "Visiter le site",
+    "viewOnGitHub": "Voir sur GitHub",
+    "liveDemo": "Démo en direct",
+    "sourceCode": "Code source",
+    "filter": "Filtrer",
+    "clearFilters": "Effacer les filtres",
+    "search": "Rechercher",
+    "submit": "Envoyer",
+    "loading": "Chargement...",
+    "learnMore": "En savoir plus"
+  },
+  "status": {
+    "completed": "Terminé",
+    "inProgress": "En cours",
+    "planned": "Planifié",
+    "archived": "Archivé",
+    "featured": "Mis en avant",
+    "private": "Privé",
+    "public": "Public"
+  },
+  "labels": {
+    "technologies": "Technologies",
+    "features": "Fonctionnalités",
+    "role": "Mon rôle",
+    "category": "Catégorie",
+    "status": "Statut",
+    "duration": "Durée",
+    "location": "Localisation",
+    "company": "Entreprise",
+    "position": "Poste",
+    "achievements": "Réalisations",
+    "description": "Description",
+    "problem": "Problème",
+    "solution": "Solution",
+    "architecture": "Architecture technique",
+    "links": "Liens",
+    "images": "Images",
+    "relatedProjects": "Projets similaires",
+    "contactInfo": "Informations de contact",
+    "socialLinks": "Réseaux sociaux",
+    "sendMeMessage": "M'envoyer un message",
+    "emailMe": "M'envoyer un email",
+    "followMe": "Me suivre"
+  },
+  "form": {
+    "name": "Nom",
+    "email": "Email",
+    "subject": "Sujet",
+    "message": "Message",
+    "namePlaceholder": "Votre nom",
+    "emailPlaceholder": "votre@email.com",
+    "subjectPlaceholder": "De quoi s'agit-il ?",
+    "messagePlaceholder": "Parlez-moi de votre projet...",
+    "nameRequired": "Le nom est requis",
+    "emailRequired": "L'email est requis",
+    "emailInvalid": "Veuillez entrer un email valide",
+    "subjectRequired": "Le sujet est requis",
+    "messageRequired": "Le message est requis",
+    "messageMinLength": "Le message doit contenir au moins 50 caractères",
+    "submitting": "Envoi en cours...",
+    "success": "Message envoyé avec succès ! Je vous répondrai bientôt.",
+    "error": "Échec de l'envoi. Veuillez réessayer ou m'envoyer un email directement.",
+    "honeypot": "Si vous êtes humain, laissez ce champ vide"
+  },
+  "footer": {
+    "copyright": "© {year} Rayen Mkadmini. Tous droits réservés.",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
+    "builtWith": "Construit avec Next.js, TypeScript & Tailwind CSS",
+    "explore": "Explorer",
+    "connect": "Connecter",
+    "location": "Localisation",
+    "contactForm": "Formulaire de contact",
+    "timezone": "Fuseau horaire",
+    "goBack": "Retour"
+  },
+  "seo": {
+    "title": "Rayen Mkadmini — Fondateur, Développeur, Passionné d'IA",
+    "description": "Portfolio personnel de Rayen Mkadmini — Fondateur & CEO de NUQYAN, Développeur Full-Stack, Passionné d'IA & Automatisation, et Professionnel de la Technologie Créative.",
+    "keywords": "Rayen Mkadmini, Développeur, Fondateur, Portfolio, NUQYAN, IA, Full-Stack, Tunisie"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "description": "Désolé, nous n'avons pas trouvé la page que vous cherchez.",
+    "backHome": "Retour à l'accueil"
+  },
+  "accessibility": {
+    "skipToContent": "Aller au contenu principal",
+    "openMenu": "Ouvrir le menu de navigation",
+    "closeMenu": "Fermer le menu de navigation",
+    "changeLanguage": "Changer de langue",
+    "currentLanguage": "Langue actuelle : {language}",
+    "themeToggle": "Changer de thème",
+    "loading": "Chargement du contenu",
+    "imageDescription": "Image : {description}"
+  },
+  "meta": {
+    "viewProject": "Voir le projet : {title}",
+    "readArticle": "Lire l'article : {title}",
+    "contactPage": "Contacter Rayen Mkadmini",
+    "aboutPage": "À propos de Rayen Mkadmini",
+    "projectsPage": "Projets de Rayen Mkadmini",
+    "skillsPage": "Compétences techniques de Rayen Mkadmini",
+    "experiencePage": "Expérience professionnelle de Rayen Mkadmini",
+    "servicesPage": "Services proposés par Rayen Mkadmini"
+  }
+}

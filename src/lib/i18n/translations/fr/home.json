@@ -1,0 +1,86 @@
+{
+  "hero": {
+    "greeting": "Bonjour, je suis",
+    "name": "Rayen Mkadmini",
+    "titles": [
+      "Fondateur & CEO de NUQYAN",
+      "Développeur Full-Stack",
+      "Passionné d'IA & d'Automatisation",
+      "Technologue Créatif"
+    ],
+    "description": "Je construis des produits numériques, des plateformes et des expériences qui résolvent de vrais problèmes. Du concept au déploiement, je crée une technologie qui compte.",
+    "cta": {
+      "primary": "Voir Mon Travail",
+      "secondary": "Me Contacter"
+    },
+    "scrollIndicator": "Faites défiler pour explorer"
+  },
+  "featuredProjects": {
+    "title": "Projets en Vedette",
+    "subtitle": "Une sélection de mes travaux les plus récents et les plus impactants",
+    "viewAll": "Voir Tous les Projets"
+  },
+  "capabilities": {
+    "title": "Compétences Principales",
+    "subtitle": "Ce que j'apporte à chaque projet",
+    "items": [
+      {
+        "title": "Développement Full-Stack",
+        "description": "Applications web de bout en bout avec des frameworks modernes et une architecture scalable"
+      },
+      {
+        "title": "Intégration IA & Automatisation",
+        "description": "Fonctionnalités propulsées par LLM, workflows intelligents et solutions IA personnalisées"
+      },
+      {
+        "title": "Logiciels d'Entreprise",
+        "description": "Systèmes ERP, plateformes de gestion et produits SaaS pour de vraies entreprises"
+      },
+      {
+        "title": "UI/UX & Design Graphique",
+        "description": "Design centré utilisateur, identité de marque et interfaces pixel-perfect"
+      },
+      {
+        "title": "DevOps & Infrastructure Cloud",
+        "description": "Pipelines CI/CD, conteneurisation et déploiements cloud-natifs"
+      },
+      {
+        "title": "Leadership Technique",
+        "description": "Construction d'équipes, décisions d'architecture et stratégie produit"
+      }
+    ]
+  },
+  "achievements": {
+    "title": "Réalisations Sélectionnées",
+    "subtitle": "Étapes et reconnaissances",
+    "stats": [
+      {
+        "value": "6+",
+        "label": "Années d'Expérience"
+      },
+      {
+        "value": "20+",
+        "label": "Projets Livrés"
+      },
+      {
+        "value": "1",
+        "label": "Entreprise Fondée"
+      },
+      {
+        "value": "100%",
+        "label": "Satisfaction Client"
+      }
+    ]
+  },
+  "experience": {
+    "title": "Parcours Professionnel",
+    "subtitle": "Où j'ai été et ce que j'ai construit",
+    "viewAll": "Voir l'Expérience Complète"
+  },
+  "contactCTA": {
+    "title": "Construisons Quelque Chose de Grand",
+    "description": "Vous avez un projet en tête ? Je suis toujours ouvert à discuter de nouvelles opportunités, de problèmes intéressants, ou simplement d'échanger sur la technologie.",
+    "button": "Commencer une Conversation",
+    "email": "hello@rayenmkadmini.com"
+  }
+}

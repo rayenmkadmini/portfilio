@@ -1,0 +1,38 @@
+{
+  "hero": {
+    "title": "Compétences Techniques",
+    "subtitle": "Technologies et domaines avec lesquels je travaille quotidiennement"
+  },
+  "categories": {
+    "frontend": "Développement Frontend",
+    "backend": "Développement Backend",
+    "database": "Ingénierie de Base de Données",
+    "ai-automation": "IA & Automatisation",
+    "devops": "DevOps & Infrastructure",
+    "cybersecurity": "Cybersécurité",
+    "design": "UI/UX & Design Graphique",
+    "business": "Business & Entrepreneuriat"
+  },
+  "levels": {
+    "expert": "Expert",
+    "advanced": "Avancé",
+    "intermediate": "Intermédiaire",
+    "beginner": "Débutant"
+  },
+  "filters": {
+    "all": "Toutes les Compétences",
+    "category": "Catégorie",
+    "level": "Niveau de Maîtrise"
+  },
+  "legend": {
+    "expert": "Expertise approfondie, peut architecturer et diriger",
+    "advanced": "Forte expérience pratique, résout des problèmes complexes",
+    "intermediate": "Connaissance solide, productif de manière autonome",
+    "beginner": "En apprentissage, familier avec les fondamentaux"
+  },
+  "evidence": {
+    "projects": "Utilisé dans les projets :",
+    "certifications": "Certifications :",
+    "years": "années d'expérience"
+  }
+}

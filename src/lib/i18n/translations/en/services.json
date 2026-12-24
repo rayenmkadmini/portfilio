@@ -1,0 +1,52 @@
+{
+  "hero": {
+    "title": "Services",
+    "subtitle": "How I can help you and your business"
+  },
+  "categories": {
+    "development": "Development",
+    "design": "Design",
+    "ai": "AI & Automation",
+    "consulting": "Consulting"
+  },
+  "serviceCard": {
+    "features": "What's Included",
+    "process": "My Process",
+    "technologies": "Technologies",
+    "deliverables": "Deliverables",
+    "timeline": "Typical Timeline",
+    "startingFrom": "Starting from",
+    "getQuote": "Get a Quote",
+    "learnMore": "Learn More"
+  },
+  "process": {
+    "title": "How We Work Together",
+    "steps": [
+      {
+        "title": "Discovery",
+        "description": "Understanding your goals, constraints, and success criteria through deep conversation."
+      },
+      {
+        "title": "Strategy",
+        "description": "Defining scope, architecture, timeline, and technical approach with clear milestones."
+      },
+      {
+        "title": "Design & Prototype",
+        "description": "Creating visual designs, user flows, and interactive prototypes for validation."
+      },
+      {
+        "title": "Development",
+        "description": "Building with clean code, tests, and documentation — deployed incrementally."
+      },
+      {
+        "title": "Launch & Iterate",
+        "description": "Production deployment, monitoring, and continuous improvement based on real usage."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Start?",
+    "description": "Every project is unique. Let's discuss your specific needs and create a tailored proposal.",
+    "button": "Start a Project"
+  }
+}

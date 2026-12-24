@@ -1,0 +1,52 @@
+{
+  "hero": {
+    "title": "Services",
+    "subtitle": "Comment je peux vous aider, vous et votre entreprise"
+  },
+  "categories": {
+    "development": "Développement",
+    "design": "Design",
+    "ai": "IA & Automatisation",
+    "consulting": "Conseil"
+  },
+  "serviceCard": {
+    "features": "Ce qui est Inclus",
+    "process": "Mon Processus",
+    "technologies": "Technologies",
+    "deliverables": "Livrables",
+    "timeline": "Délai Typique",
+    "startingFrom": "À partir de",
+    "getQuote": "Obtenir un Devis",
+    "learnMore": "En Savoir Plus"
+  },
+  "process": {
+    "title": "Comment Nous Travaillons Ensemble",
+    "steps": [
+      {
+        "title": "Découverte",
+        "description": "Comprendre vos objectifs, contraintes et critères de succès par une conversation approfondie."
+      },
+      {
+        "title": "Stratégie",
+        "description": "Définir le périmètre, l'architecture, le calendrier et l'approche technique avec des jalons clairs."
+      },
+      {
+        "title": "Design & Prototype",
+        "description": "Créer des designs visuels, des flux utilisateurs et des prototypes interactifs pour validation."
+      },
+      {
+        "title": "Développement",
+        "description": "Construire avec du code propre, des tests et de la documentation — déployé de manière incrémentale."
+      },
+      {
+        "title": "Lancement & Itération",
+        "description": "Déploiement en production, monitoring et amélioration continue basée sur l'usage réel."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Prêt à Commencer ?",
+    "description": "Chaque projet est unique. Discutons de vos besoins spécifiques et créons une proposition sur mesure.",
+    "button": "Lancer un Projet"
+  }
+}

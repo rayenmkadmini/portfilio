@@ -1,0 +1,46 @@
+{
+  "hero": {
+    "title": "السيرة الذاتية",
+    "subtitle": "حمّل السيرة الذاتية تاعني أو شوف البروفايل المهني تاعي على الإنترنت"
+  },
+  "download": {
+    "title": "حمّل السيرة الذاتية PDF",
+    "description": "خُذ كل التفاصيل تاع خبراتي ومهاراتي وتعليمي بتنسيق PDF واضح.",
+    "button": "حمّل السيرة الذاتية (PDF)"
+  },
+  "linkedin": {
+    "title": "شوف على لينكد إن",
+    "description": "شوف التاريخ المهني الكامل تاعي والتوصيات والعلاقات.",
+    "button": "شوف بروفايل لينكد إن"
+  },
+  "github": {
+    "title": "شوف على غيت هاب",
+    "description": "استكشف المشاريع مفتوحة المصدر تاعي والمساهمات وأمثلة الكود.",
+    "button": "شوف بروفايل غيت هاب"
+  },
+  "summary": {
+    "title": "ملخص سريع",
+    "experience": "الخبرة",
+    "coreSkills": "المهارات الأساسية",
+    "highlightedProjects": "مشاريع بارزة",
+    "experienceItems": [
+      "مؤسس ومدير عام في NUQYAN (2023–توا)",
+      "مطور Full-Stack أول (2020–2022)",
+      "قائد مصمم جرافيك (2018–2020)"
+    ],
+    "skillItems": [
+      "React، Next.js، TypeScript",
+      "Node.js، Python، PostgreSQL",
+      "AWS، Docker، CI/CD",
+      "تكامل AI/ML، n8n",
+      "Figma، Adobe Creative Suite"
+    ],
+    "projectItems": [
+      "NUQYAN — وكالة رقمية ومنصة تقنية",
+      "DARKGYM — نظام إدارة قاعات رياضية",
+      "HAJJI SHOWROOM ERP — إدارة أعمال",
+      "SMART TATAOUINE — مفهوم مدينة ذكية",
+      "BAC AI STUDIO — ذكاء اصطناعي تعليمي"
+    ]
+  }
+}

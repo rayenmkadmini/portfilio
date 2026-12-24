@@ -1,0 +1,84 @@
+{
+  "hero": {
+    "title": "Politique de Confidentialité",
+    "lastUpdated": "Dernière mise à jour"
+  },
+  "intro": {
+    "title": "1. Introduction",
+    "p1": "Bienvenue sur le site portfolio personnel de Rayen Mkadmini (« je », « me », « my »). Cette Politique de Confidentialité explique comment je collecte, utilise et protège vos informations lorsque vous visitez ce site.",
+    "p2": "En utilisant ce site, vous acceptez la collecte et l'utilisation des informations conformément à cette politique."
+  },
+  "collect": {
+    "title": "2. Informations que je collecte",
+    "provideTitle": "2.1 Informations que vous fournissez",
+    "provideItems": [
+      "Nom et adresse e-mail lorsque vous soumettez le formulaire de contact",
+      "Le contenu du message que vous choisissez d'envoyer"
+    ],
+    "autoTitle": "2.2 Informations collectées automatiquement",
+    "autoItems": [
+      "Adresse IP et informations du navigateur",
+      "Pages visitées et temps passé",
+      "Site référent",
+      "Informations sur l'appareil et le système d'exploitation"
+    ]
+  },
+  "use": {
+    "title": "3. Comment j'utilise vos informations",
+    "items": [
+      "Pour répondre à vos demandes et messages",
+      "Pour améliorer l'expérience du site",
+      "Pour analyser le trafic et les habitudes d'utilisation",
+      "Pour prévenir le spam et les abus",
+      "Pour me conformer aux obligations légales"
+    ]
+  },
+  "cookies": {
+    "title": "4. Cookies et suivi",
+    "intro": "Ce site utilise un minimum de cookies et de suivi :",
+    "essential": "Cookies essentiels : nécessaires au fonctionnement du site (préférence de langue, préférence de thème)",
+    "analytics": "Cookies analytics : analytics respectueux de la vie privée (aucune donnée personnelle collectée)",
+    "outro": "Vous pouvez désactiver les cookies dans les paramètres de votre navigateur, bien que certaines fonctionnalités peuvent ne pas fonctionner correctement."
+  },
+  "thirdParty": {
+    "title": "5. Services tiers",
+    "intro": "Ce site peut utiliser les services tiers suivants :",
+    "items": [
+      "Vercel (hébergement et analytics)",
+      "GitHub (liens sociaux et références de projets)",
+      "LinkedIn (liens sociaux)"
+    ],
+    "outro": "Ces services ont leurs propres politiques de confidentialité. Je vous encourage à les consulter."
+  },
+  "retention": {
+    "title": "6. Conservation des données",
+    "p1": "Les soumissions du formulaire de contact sont conservées aussi longtemps que nécessaire pour répondre à votre demande, généralement pas plus de 12 mois.",
+    "p2": "Les données analytics sont agrégées et anonymisées, conservées selon la politique du fournisseur analytics."
+  },
+  "rights": {
+    "title": "7. Vos droits",
+    "intro": "Selon votre localisation, vous pouvez avoir le droit de :",
+    "items": [
+      "Accéder à vos données personnelles",
+      "Demander la correction de données inexactes",
+      "Demander la suppression de vos données",
+      "Vous opposer au traitement de vos données",
+      "Demander la portabilité des données"
+    ],
+    "outro": "Pour exercer ces droits, contactez-moi à"
+  },
+  "security": {
+    "title": "8. Sécurité",
+    "p1": "Je mets en œuvre des mesures techniques et organisationnelles appropriées pour protéger vos données personnelles contre tout accès, altération, divulgation ou destruction non autorisés.",
+    "p2": "Cependant, aucune méthode de transmission sur Internet ou de stockage électronique n'est sécurisée à 100 %."
+  },
+  "changes": {
+    "title": "9. Modifications de cette politique",
+    "p1": "Je peux mettre à jour cette Politique de Confidentialité de temps en temps. Les modifications seront publiées sur cette page avec une date de « Dernière mise à jour » actualisée.",
+    "p2": "Je vous encourage à consulter cette politique périodiquement pour tout changement."
+  },
+  "contact": {
+    "title": "10. Contact",
+    "p": "Si vous avez des questions sur cette Politique de Confidentialité, veuillez me contacter à :"
+  }
+}

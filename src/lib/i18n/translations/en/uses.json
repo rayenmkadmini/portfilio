@@ -1,0 +1,19 @@
+{
+  "hero": {
+    "title": "Uses",
+    "subtitle": "The tools, hardware, and software I use daily to build products"
+  },
+  "categoryDescription": "The {category} that power my daily workflow",
+  "viewDetails": "View Details",
+  "dotfiles": {
+    "title": "Dotfiles & Config",
+    "description": "My development environment configuration, shared publicly for reference",
+    "button": "View on GitHub"
+  },
+  "categories": {
+    "hardware": "Hardware",
+    "software": "Software",
+    "stack": "Development Stack",
+    "essentials": "Daily Essentials"
+  }
+}

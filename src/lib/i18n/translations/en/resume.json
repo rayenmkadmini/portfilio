@@ -1,0 +1,46 @@
+{
+  "hero": {
+    "title": "Resume / CV",
+    "subtitle": "Download my resume or view my professional profile online"
+  },
+  "download": {
+    "title": "Download PDF Resume",
+    "description": "Get the full details of my experience, skills, and education in a clean PDF format.",
+    "button": "Download Resume (PDF)"
+  },
+  "linkedin": {
+    "title": "View on LinkedIn",
+    "description": "See my complete professional history, recommendations, and connections.",
+    "button": "View LinkedIn Profile"
+  },
+  "github": {
+    "title": "View on GitHub",
+    "description": "Explore my open source projects, contributions, and code samples.",
+    "button": "View GitHub Profile"
+  },
+  "summary": {
+    "title": "Quick Summary",
+    "experience": "Experience",
+    "coreSkills": "Core Skills",
+    "highlightedProjects": "Highlighted Projects",
+    "experienceItems": [
+      "Founder & CEO at NUQYAN (2023–present)",
+      "Senior Full-Stack Developer (2020–2022)",
+      "Lead Graphic Designer (2018–2020)"
+    ],
+    "skillItems": [
+      "React, Next.js, TypeScript",
+      "Node.js, Python, PostgreSQL",
+      "AWS, Docker, CI/CD",
+      "AI/ML Integration, n8n",
+      "Figma, Adobe Creative Suite"
+    ],
+    "projectItems": [
+      "NUQYAN — Digital Agency & Tech Platform",
+      "DARKGYM — Gym Management System",
+      "HAJJI SHOWROOM ERP — Business Management",
+      "SMART TATAOUINE — Smart City Concept",
+      "BAC AI STUDIO — Educational AI"
+    ]
+  }
+}

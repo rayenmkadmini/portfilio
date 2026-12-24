@@ -1,0 +1,57 @@
+{
+  "home": {
+    "title": "Rayen Mkadmini — Founder, Developer, AI Enthusiast",
+    "description": "Personal portfolio of Rayen Mkadmini — Founder & CEO of NUQYAN, Full-Stack Developer, AI & Automation Enthusiast, and Creative Technology Professional based in Tunisia.",
+    "keywords": "Rayen Mkadmini, Developer, Founder, Portfolio, NUQYAN, AI, Full-Stack, Tunisia, Software Engineer"
+  },
+  "about": {
+    "title": "About Rayen Mkadmini — Biography & Story",
+    "description": "Learn about Rayen Mkadmini's journey from graphic designer to technology founder. Professional biography, philosophy, and ambitions.",
+    "keywords": "Rayen Mkadmini biography, About Rayen Mkadmini, Software Developer story, NUQYAN founder"
+  },
+  "projects": {
+    "title": "Projects by Rayen Mkadmini — Portfolio",
+    "description": "Explore Rayen Mkadmini's professional projects: NUQYAN, DARKGYM, HAJJI SHOWROOM ERP, SMART TATAOUINE, BAC AI STUDIO, and more.",
+    "keywords": "Rayen Mkadmini projects, NUQYAN, DARKGYM, HAJJI ERP, SMART TATAOUINE, BAC AI STUDIO, Portfolio"
+  },
+  "skills": {
+    "title": "Technical Skills — Rayen Mkadmini",
+    "description": "Rayen Mkadmini's technical expertise: Frontend, Backend, Database, AI & Automation, DevOps, Cybersecurity, Design, and Business.",
+    "keywords": "Rayen Mkadmini skills, Technical skills, Full-Stack Developer skills, AI Developer skills"
+  },
+  "experience": {
+    "title": "Experience — Rayen Mkadmini",
+    "description": "Professional experience timeline of Rayen Mkadmini: Founder & CEO at NUQYAN, Graphic Design Lead, and more.",
+    "keywords": "Rayen Mkadmini experience, NUQYAN CEO, Professional experience, Career timeline"
+  },
+  "services": {
+    "title": "Services — Rayen Mkadmini",
+    "description": "Professional services by Rayen Mkadmini: Web Development, Full-Stack Applications, Business Software, AI Integration, UI/UX Design, and Consulting.",
+    "keywords": "Rayen Mkadmini services, Web Development services, AI Integration, UI/UX Design, Software Consulting"
+  },
+  "contact": {
+    "title": "Contact Rayen Mkadmini",
+    "description": "Get in touch with Rayen Mkadmini for project inquiries, collaborations, or professional opportunities. Based in Tunisia, available worldwide.",
+    "keywords": "Contact Rayen Mkadmini, Hire Rayen Mkadmini, Project inquiry, Freelance developer Tunisia"
+  },
+  "resume": {
+    "title": "Resume — Rayen Mkadmini",
+    "description": "Download or view the professional resume of Rayen Mkadmini, Founder & CEO of NUQYAN and full-stack developer.",
+    "keywords": "Rayen Mkadmini resume, Rayen Mkadmini CV, developer resume Tunisia"
+  },
+  "uses": {
+    "title": "Uses — Rayen Mkadmini",
+    "description": "The hardware, software, and development stack Rayen Mkadmini uses daily to build products.",
+    "keywords": "Rayen Mkadmini uses, development setup, tools and stack"
+  },
+  "privacy": {
+    "title": "Privacy Policy — Rayen Mkadmini",
+    "description": "Privacy policy for the personal website of Rayen Mkadmini. How information is collected, used, and protected.",
+    "keywords": "Rayen Mkadmini privacy policy, website privacy"
+  },
+  "blog": {
+    "title": "Blog — Rayen Mkadmini",
+    "description": "Articles and insights by Rayen Mkadmini on software development, artificial intelligence, and entrepreneurship.",
+    "keywords": "Rayen Mkadmini blog, software development articles, AI insights"
+  }
+}
