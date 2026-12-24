@@ -1,0 +1,33 @@
+{
+  "hero": {
+    "title": "الخبرة",
+    "subtitle": "مسيرتي المهنية حتى الآن"
+  },
+  "timeline": {
+    "present": "الحاضر",
+    "duration": "{start} — {end}",
+    "current": "{start} — الحاضر",
+    "achievements": "إنجازات رئيسية",
+    "technologies": "التقنيات",
+    "viewDetails": "عرض التفاصيل"
+  },
+  "categories": {
+    "full-time": "دوام كامل",
+    "freelance": "عمل حر",
+    "founder": "مؤسس",
+    "internship": "تدريب",
+    "volunteer": "تطوع"
+  },
+  "currentRole": {
+    "label": "الدور الحالي",
+    "company": "NUQYAN",
+    "position": "مؤسس ورئيس تنفيذي",
+    "description": "قيادة وكالة رقمية ومنصة تقنية تبني حلول برمجية مخصصة للشركات عبر الصناعات."
+  },
+  "stats": {
+    "totalYears": "سنوات الخبرة",
+    "companies": "الشركات",
+    "projects": "المشاريع المسلمة",
+    "roles": "الأدوار التي شغلتها"
+  }
+}

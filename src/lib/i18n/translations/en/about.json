@@ -1,0 +1,72 @@
+{
+  "hero": {
+    "title": "About Me",
+    "subtitle": "The person behind the code"
+  },
+  "biography": {
+    "title": "Professional Biography",
+    "content": [
+      "I'm Rayen Mkadmini, a technology entrepreneur and full-stack developer based in Tunisia. As the Founder & CEO of NUQYAN, I lead a digital agency and technology platform that helps businesses transform through custom software solutions.",
+      "My journey in technology began with a passion for graphic design, which evolved into a deep love for building functional, beautiful software. This unique combination of design sensibility and technical expertise allows me to approach problems holistically — considering not just how things work, but how they feel and why they matter.",
+      "Over the years, I've had the privilege of working on diverse projects: from gym management systems and ERP platforms to smart city concepts and AI-powered educational tools. Each project has taught me something new and reinforced my belief that technology should serve people, not the other way around."
+    ]
+  },
+  "story": {
+    "title": "My Story",
+    "content": [
+      "It started with pixels. As a graphic designer, I was obsessed with visual perfection — typography, color theory, composition. But I kept hitting a wall: beautiful designs that couldn't come to life because I didn't control the implementation.",
+      "So I learned to code. First frontend, then backend, then databases, then infrastructure. Each layer deepened my understanding and expanded what I could build independently.",
+      "The turning point came when I realized I could combine both worlds. Not just design OR development, but design AND development — plus product thinking, business strategy, and emerging technologies like AI.",
+      "Today, I run NUQYAN, where we build custom software for businesses that need more than off-the-shelf solutions. I also explore AI automation, contribute to open source, and continuously push the boundaries of what's possible at the intersection of creativity and technology."
+    ]
+  },
+  "philosophy": {
+    "title": "Philosophy & Methodology",
+    "principles": [
+      {
+        "title": "Design with Intent",
+        "description": "Every decision — visual, technical, architectural — should have a clear purpose tied to user value."
+      },
+      {
+        "title": "Ship Iteratively",
+        "description": "Perfection is the enemy of done. Build, measure, learn, and improve in cycles."
+      },
+      {
+        "title": "Own the Outcome",
+        "description": "Not just the code, but the result. If it doesn't work for the user, it doesn't work."
+      },
+      {
+        "title": "Stay Curious",
+        "description": "Technology evolves fast. Continuous learning isn't optional — it's the job."
+      },
+      {
+        "title": "Simplicity Scales",
+        "description": "Complex solutions create complex problems. Favor boring, proven technology over shiny new tools."
+      },
+      {
+        "title": "Build Trust",
+        "description": "With clients, users, and teammates. Transparency, reliability, and honest communication are non-negotiable."
+      }
+    ]
+  },
+  "interests": {
+    "title": "Beyond Code",
+    "items": [
+      "AI & Machine Learning research",
+      "Open source contribution",
+      "Technical writing & knowledge sharing",
+      "Photography & visual arts",
+      "Reading: systems thinking, philosophy, sci-fi",
+      "Mentoring junior developers"
+    ]
+  },
+  "ambitions": {
+    "title": "Where I'm Headed",
+    "content": [
+      "Scaling NUQYAN into a premier technology partner for innovative companies across MENA and beyond.",
+      "Building AI-native products that augment human creativity rather than replace it.",
+      "Contributing more substantially to open source, particularly in developer tooling and AI infrastructure.",
+      "Sharing knowledge through writing, speaking, and mentorship — lifting others as I climb."
+    ]
+  }
+}

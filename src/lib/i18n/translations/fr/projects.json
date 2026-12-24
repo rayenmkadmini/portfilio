@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "title": "Projets",
+    "subtitle": "Une collection curatée de mon travail professionnel"
+  },
+  "filters": {
+    "all": "Tous les Projets",
+    "categories": {
+      "web-app": "Applications Web",
+      "mobile-app": "Applications Mobiles",
+      "desktop-app": "Applications Desktop",
+      "api": "APIs & Backend",
+      "ai-ml": "IA & Machine Learning",
+      "design": "Design & Branding",
+      "automation": "Automatisation",
+      "business-software": "Logiciels d'Entreprise",
+      "open-source": "Open Source"
+    },
+    "statuses": {
+      "completed": "Terminé",
+      "in-progress": "En Cours",
+      "planned": "Planifié",
+      "archived": "Archivé"
+    },
+    "clear": "Effacer les Filtres",
+    "results": "{count} projet(s) trouvé(s)"
+  },
+  "projectCard": {
+    "viewDetails": "Voir les Détails",
+    "technologies": "Technologies",
+    "status": "Statut",
+    "category": "Catégorie",
+    "liveDemo": "Démo Live",
+    "sourceCode": "Code Source",
+    "private": "Dépôt Privé"
+  },
+  "projectDetail": {
+    "overview": "Aperçu du Projet",
+    "problem": "Le Problème",
+    "solution": "La Solution",
+    "architecture": "Architecture Technique",
+    "myRole": "Mon Rôle",
+    "features": "Fonctionnalités Clés",
+    "technologies": "Technologies Utilisées",
+    "links": "Liens",
+    "gallery": "Galerie du Projet",
+    "relatedProjects": "Projets Connexes",
+    "backToProjects": "← Retour aux Projets",
+    "notFound": "Projet Non Trouvé",
+    "notFoundDescription": "Le projet que vous cherchez n'existe pas ou a été supprimé."
+  },
+  "stats": {
+    "totalProjects": "Total Projets",
+    "completed": "Terminés",
+    "inProgress": "En Cours",
+    "featured": "En Vedette",
+    "technologies": "Technologies"
+  }
+}

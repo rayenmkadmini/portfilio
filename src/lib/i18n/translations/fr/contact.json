@@ -1,0 +1,86 @@
+{
+  "hero": {
+    "title": "Prenons Contact",
+    "subtitle": "Un projet en tête ? Parlons-en."
+  },
+  "form": {
+    "title": "Envoyer un Message",
+    "description": "Remplissez le formulaire et je vous répondrai sous 24-48h.",
+    "fields": {
+      "name": {
+        "label": "Votre Nom",
+        "placeholder": "Jean Dupont"
+      },
+      "email": {
+        "label": "Adresse Email",
+        "placeholder": "jean@example.com"
+      },
+      "subject": {
+        "label": "Sujet",
+        "placeholder": "Demande de projet, collaboration, ou juste pour dire bonjour"
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Parlez-moi de votre projet, délais, budget, ou tout ce qui est pertinent..."
+      }
+    },
+    "submit": "Envoyer le Message",
+    "submitting": "Envoi en cours...",
+    "success": "Merci pour votre message ! Je vous répondrai bientôt.",
+    "error": "Une erreur est survenue. Veuillez réessayer ou m'envoyer un email directement.",
+    "honeypot": "Si vous êtes humain, laissez ce champ vide"
+  },
+  "info": {
+    "title": "Autres Façons de Me Contacter",
+    "email": {
+      "label": "Email",
+      "value": "hello@rayenmkadmini.com",
+      "description": "Idéal pour les demandes de projet et communication formelle"
+    },
+    "linkedin": {
+      "label": "LinkedIn",
+      "value": "linkedin.com/in/rayenmkadmini",
+      "description": "Réseau professionnel et actualités"
+    },
+    "github": {
+      "label": "GitHub",
+      "value": "github.com/rayenmkadmini",
+      "description": "Open source et exemples de code"
+    },
+    "location": {
+      "label": "Localisation",
+      "value": "Tunisie",
+      "description": "Disponible pour travail à distance dans le monde entier"
+    },
+    "responseTime": {
+      "label": "Temps de Réponse",
+      "value": "24-48 heures",
+      "description": "Réponse typique pendant les jours ouvrés"
+    }
+  },
+  "faq": {
+    "title": "Questions Fréquentes",
+    "questions": [
+      {
+        "question": "Quel est votre délai de projet typique ?",
+        "answer": "Cela varie considérablement selon la portée. Une simple landing page peut prendre 2-3 semaines, tandis qu'une plateforme SaaS complète peut prendre 3-6 mois. Je fournirai un calendrier détaillé après notre appel de découverte."
+      },
+      {
+        "question": "Travaillez-vous avec des startups ?",
+        "answer": "Absolument. J'ai travaillé avec des startups en phase initiale et comprends les contraintes de ressources limitées et de délais serrés. Je peux aider au développement MVP, à la stratégie technique et au scaling."
+      },
+      {
+        "question": "Quel est votre modèle de tarification ?",
+        "answer": "J'offre à la fois du prix fixe (pour des périmètres bien définis) et du temps-matériaux (pour des projets évolutifs). Des arrangements en forfait sont disponibles pour le travail continu. Discutons de ce qui convient à votre situation."
+      },
+      {
+        "question": "Pouvez-vous travailler avec mon équipe existante ?",
+        "answer": "Oui. Je peux augmenter votre équipe comme développeur senior, lead technique ou architecte. Je suis à l'aise pour plonger dans des bases de code existantes et collaborer avec des équipes internes."
+      },
+      {
+        "question": "Fournissez-vous une maintenance continue ?",
+        "answer": "Oui, via des accords de forfait. Cela inclut le monitoring, les mises à jour, les correctifs de sécurité, les améliorations de fonctionnalités et le support technique."
+      }
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "app": {
+    "name": "Rayen Mkadmini",
+    "brandName": "RAYEN MKADMINI",
+    "tagline": "Founder & CEO of NUQYAN. Software Developer. AI & Automation Enthusiast. Creative Technologist."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "skills": "Skills",
+    "experience": "Experience",
+    "services": "Services",
+    "contact": "Contact",
+    "resume": "Resume",
+    "blog": "Blog",
+    "uses": "Uses"
+  },
+  "actions": {
+    "viewProject": "View Project",
+    "viewDetails": "View Details",
+    "readMore": "Read More",
+    "getInTouch": "Get In Touch",
+    "sendMessage": "Send Message",
+    "downloadCV": "Download CV",
+    "visitWebsite": "Visit Website",
+    "viewOnGitHub": "View on GitHub",
+    "liveDemo": "Live Demo",
+    "sourceCode": "Source Code",
+    "filter": "Filter",
+    "clearFilters": "Clear Filters",
+    "search": "Search",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "learnMore": "Learn More"
+  },
+  "status": {
+    "completed": "Completed",
+    "inProgress": "In Progress",
+    "planned": "Planned",
+    "archived": "Archived",
+    "featured": "Featured",
+    "private": "Private",
+    "public": "Public"
+  },
+  "labels": {
+    "technologies": "Technologies",
+    "features": "Features",
+    "role": "My Role",
+    "category": "Category",
+    "status": "Status",
+    "duration": "Duration",
+    "location": "Location",
+    "company": "Company",
+    "position": "Position",
+    "achievements": "Achievements",
+    "description": "Description",
+    "problem": "Problem",
+    "solution": "Solution",
+    "architecture": "Technical Architecture",
+    "links": "Links",
+    "images": "Images",
+    "relatedProjects": "Related Projects",
+    "contactInfo": "Contact Information",
+    "socialLinks": "Social Links",
+    "sendMeMessage": "Send me a message",
+    "emailMe": "Email me directly",
+    "followMe": "Follow me"
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "your@email.com",
+    "subjectPlaceholder": "What's this about?",
+    "messagePlaceholder": "Tell me about your project...",
+    "nameRequired": "Name is required",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Please enter a valid email",
+    "subjectRequired": "Subject is required",
+    "messageRequired": "Message is required",
+    "messageMinLength": "Message must be at least 50 characters",
+    "submitting": "Sending...",
+    "success": "Message sent successfully! I'll get back to you soon.",
+    "error": "Failed to send message. Please try again or email me directly.",
+    "honeypot": "If you're human, leave this blank"
+  },
+  "footer": {
+    "copyright": "© {year} Rayen Mkadmini. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "builtWith": "Built with Next.js, TypeScript & Tailwind CSS",
+    "explore": "Explore",
+    "connect": "Connect",
+    "location": "Location",
+    "contactForm": "Contact Form",
+    "timezone": "Timezone",
+    "goBack": "Go Back"
+  },
+  "seo": {
+    "title": "Rayen Mkadmini — Founder, Developer, AI Enthusiast",
+    "description": "Personal portfolio of Rayen Mkadmini — Founder & CEO of NUQYAN, Full-Stack Developer, AI & Automation Enthusiast, and Creative Technology Professional.",
+    "keywords": "Rayen Mkadmini, Developer, Founder, Portfolio, NUQYAN, AI, Full-Stack, Tunisia"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "Sorry, we couldn't find the page you're looking for.",
+    "backHome": "Back to Home"
+  },
+  "accessibility": {
+    "skipToContent": "Skip to main content",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "changeLanguage": "Change language",
+    "currentLanguage": "Current language: {language}",
+    "themeToggle": "Toggle theme",
+    "loading": "Loading content",
+    "imageDescription": "Image: {description}"
+  },
+  "meta": {
+    "viewProject": "View project: {title}",
+    "readArticle": "Read article: {title}",
+    "contactPage": "Contact Rayen Mkadmini",
+    "aboutPage": "About Rayen Mkadmini",
+    "projectsPage": "Projects by Rayen Mkadmini",
+    "skillsPage": "Technical skills of Rayen Mkadmini",
+    "experiencePage": "Professional experience of Rayen Mkadmini",
+    "servicesPage": "Services offered by Rayen Mkadmini"
+  }
+}

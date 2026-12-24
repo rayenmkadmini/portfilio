@@ -1,0 +1,766 @@
+{
+  "common": {
+    "app": {
+      "name": "Rayen Mkadmini",
+      "brandName": "RAYEN MKADMINI",
+      "tagline": "Founder & CEO of NUQYAN. Software Developer. AI & Automation Enthusiast. Creative Technologist."
+    },
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "projects": "Projects",
+      "skills": "Skills",
+      "experience": "Experience",
+      "services": "Services",
+      "contact": "Contact",
+      "resume": "Resume",
+      "blog": "Blog",
+      "uses": "Uses"
+    },
+    "actions": {
+      "viewProject": "View Project",
+      "viewDetails": "View Details",
+      "readMore": "Read More",
+      "getInTouch": "Get In Touch",
+      "sendMessage": "Send Message",
+      "downloadCV": "Download CV",
+      "visitWebsite": "Visit Website",
+      "viewOnGitHub": "View on GitHub",
+      "liveDemo": "Live Demo",
+      "sourceCode": "Source Code",
+      "filter": "Filter",
+      "clearFilters": "Clear Filters",
+      "search": "Search",
+      "submit": "Submit",
+      "loading": "Loading...",
+      "learnMore": "Learn More"
+    },
+    "status": {
+      "completed": "Completed",
+      "inProgress": "In Progress",
+      "planned": "Planned",
+      "archived": "Archived",
+      "featured": "Featured",
+      "private": "Private",
+      "public": "Public"
+    },
+    "labels": {
+      "technologies": "Technologies",
+      "features": "Features",
+      "role": "My Role",
+      "category": "Category",
+      "status": "Status",
+      "duration": "Duration",
+      "location": "Location",
+      "company": "Company",
+      "position": "Position",
+      "achievements": "Achievements",
+      "description": "Description",
+      "problem": "Problem",
+      "solution": "Solution",
+      "architecture": "Technical Architecture",
+      "links": "Links",
+      "images": "Images",
+      "relatedProjects": "Related Projects",
+      "contactInfo": "Contact Information",
+      "socialLinks": "Social Links",
+      "sendMeMessage": "Send me a message",
+      "emailMe": "Email me directly",
+      "followMe": "Follow me"
+    },
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "namePlaceholder": "Your name",
+      "emailPlaceholder": "your@email.com",
+      "subjectPlaceholder": "What's this about?",
+      "messagePlaceholder": "Tell me about your project...",
+      "nameRequired": "Name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email",
+      "subjectRequired": "Subject is required",
+      "messageRequired": "Message is required",
+      "messageMinLength": "Message must be at least 50 characters",
+      "submitting": "Sending...",
+      "success": "Message sent successfully! I'll get back to you soon.",
+      "error": "Failed to send message. Please try again or email me directly.",
+      "honeypot": "If you're human, leave this blank"
+    },
+    "footer": {
+      "copyright": "© {year} Rayen Mkadmini. All rights reserved.",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "builtWith": "Built with Next.js, TypeScript & Tailwind CSS",
+      "explore": "Explore",
+      "connect": "Connect",
+      "location": "Location",
+      "contactForm": "Contact Form",
+      "timezone": "Timezone",
+      "goBack": "Go Back"
+    },
+    "seo": {
+      "title": "Rayen Mkadmini — Founder, Developer, AI Enthusiast",
+      "description": "Personal portfolio of Rayen Mkadmini — Founder & CEO of NUQYAN, Full-Stack Developer, AI & Automation Enthusiast, and Creative Technology Professional.",
+      "keywords": "Rayen Mkadmini, Developer, Founder, Portfolio, NUQYAN, AI, Full-Stack, Tunisia"
+    },
+    "notFound": {
+      "title": "Page Not Found",
+      "description": "Sorry, we couldn't find the page you're looking for.",
+      "backHome": "Back to Home"
+    },
+    "accessibility": {
+      "skipToContent": "Skip to main content",
+      "openMenu": "Open navigation menu",
+      "closeMenu": "Close navigation menu",
+      "changeLanguage": "Change language",
+      "currentLanguage": "Current language: {language}",
+      "themeToggle": "Toggle theme",
+      "loading": "Loading content",
+      "imageDescription": "Image: {description}"
+    },
+    "meta": {
+      "viewProject": "View project: {title}",
+      "readArticle": "Read article: {title}",
+      "contactPage": "Contact Rayen Mkadmini",
+      "aboutPage": "About Rayen Mkadmini",
+      "projectsPage": "Projects by Rayen Mkadmini",
+      "skillsPage": "Technical skills of Rayen Mkadmini",
+      "experiencePage": "Professional experience of Rayen Mkadmini",
+      "servicesPage": "Services offered by Rayen Mkadmini"
+    }
+  },
+  "home": {
+    "hero": {
+      "greeting": "Hello, I'm",
+      "name": "Rayen Mkadmini",
+      "titles": [
+        "Founder & CEO of NUQYAN",
+        "Full-Stack Developer",
+        "AI & Automation Enthusiast",
+        "Creative Technologist"
+      ],
+      "description": "I build digital products, platforms, and experiences that solve real problems. From concept to deployment, I craft technology that matters.",
+      "cta": {
+        "primary": "View My Work",
+        "secondary": "Get In Touch"
+      },
+      "scrollIndicator": "Scroll to explore"
+    },
+    "featuredProjects": {
+      "title": "Featured Projects",
+      "subtitle": "A selection of my recent and most impactful work",
+      "viewAll": "View All Projects"
+    },
+    "capabilities": {
+      "title": "Core Capabilities",
+      "subtitle": "What I bring to every project",
+      "items": [
+        {
+          "title": "Full-Stack Development",
+          "description": "End-to-end web applications with modern frameworks and scalable architecture"
+        },
+        {
+          "title": "AI Integration & Automation",
+          "description": "LLM-powered features, intelligent workflows, and custom AI solutions"
+        },
+        {
+          "title": "Business Software",
+          "description": "ERP systems, management platforms, and SaaS products for real businesses"
+        },
+        {
+          "title": "UI/UX & Graphic Design",
+          "description": "User-centered design, brand identity, and pixel-perfect interfaces"
+        },
+        {
+          "title": "DevOps & Cloud Infrastructure",
+          "description": "CI/CD pipelines, containerization, and cloud-native deployments"
+        },
+        {
+          "title": "Technical Leadership",
+          "description": "Team building, architecture decisions, and product strategy"
+        }
+      ]
+    },
+    "achievements": {
+      "title": "Selected Achievements",
+      "subtitle": "Milestones and recognition",
+      "stats": [
+        {
+          "value": "6+",
+          "label": "Years Experience"
+        },
+        {
+          "value": "20+",
+          "label": "Projects Delivered"
+        },
+        {
+          "value": "1",
+          "label": "Company Founded"
+        },
+        {
+          "value": "100%",
+          "label": "Client Satisfaction"
+        }
+      ]
+    },
+    "experience": {
+      "title": "Professional Journey",
+      "subtitle": "Where I've been and what I've built",
+      "viewAll": "View Full Experience"
+    },
+    "contactCTA": {
+      "title": "Let's Build Something Great",
+      "description": "Have a project in mind? I'm always open to discussing new opportunities, interesting problems, or just having a chat about technology.",
+      "button": "Start a Conversation",
+      "email": "hello@rayenmkadmini.com"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "About Me",
+      "subtitle": "The person behind the code"
+    },
+    "biography": {
+      "title": "Professional Biography",
+      "content": [
+        "I'm Rayen Mkadmini, a technology entrepreneur and full-stack developer based in Tunisia. As the Founder & CEO of NUQYAN, I lead a digital agency and technology platform that helps businesses transform through custom software solutions.",
+        "My journey in technology began with a passion for graphic design, which evolved into a deep love for building functional, beautiful software. This unique combination of design sensibility and technical expertise allows me to approach problems holistically — considering not just how things work, but how they feel and why they matter.",
+        "Over the years, I've had the privilege of working on diverse projects: from gym management systems and ERP platforms to smart city concepts and AI-powered educational tools. Each project has taught me something new and reinforced my belief that technology should serve people, not the other way around."
+      ]
+    },
+    "story": {
+      "title": "My Story",
+      "content": [
+        "It started with pixels. As a graphic designer, I was obsessed with visual perfection — typography, color theory, composition. But I kept hitting a wall: beautiful designs that couldn't come to life because I didn't control the implementation.",
+        "So I learned to code. First frontend, then backend, then databases, then infrastructure. Each layer deepened my understanding and expanded what I could build independently.",
+        "The turning point came when I realized I could combine both worlds. Not just design OR development, but design AND development — plus product thinking, business strategy, and emerging technologies like AI.",
+        "Today, I run NUQYAN, where we build custom software for businesses that need more than off-the-shelf solutions. I also explore AI automation, contribute to open source, and continuously push the boundaries of what's possible at the intersection of creativity and technology."
+      ]
+    },
+    "philosophy": {
+      "title": "Philosophy & Methodology",
+      "principles": [
+        {
+          "title": "Design with Intent",
+          "description": "Every decision — visual, technical, architectural — should have a clear purpose tied to user value."
+        },
+        {
+          "title": "Ship Iteratively",
+          "description": "Perfection is the enemy of done. Build, measure, learn, and improve in cycles."
+        },
+        {
+          "title": "Own the Outcome",
+          "description": "Not just the code, but the result. If it doesn't work for the user, it doesn't work."
+        },
+        {
+          "title": "Stay Curious",
+          "description": "Technology evolves fast. Continuous learning isn't optional — it's the job."
+        },
+        {
+          "title": "Simplicity Scales",
+          "description": "Complex solutions create complex problems. Favor boring, proven technology over shiny new tools."
+        },
+        {
+          "title": "Build Trust",
+          "description": "With clients, users, and teammates. Transparency, reliability, and honest communication are non-negotiable."
+        }
+      ]
+    },
+    "interests": {
+      "title": "Beyond Code",
+      "items": [
+        "AI & Machine Learning research",
+        "Open source contribution",
+        "Technical writing & knowledge sharing",
+        "Photography & visual arts",
+        "Reading: systems thinking, philosophy, sci-fi",
+        "Mentoring junior developers"
+      ]
+    },
+    "ambitions": {
+      "title": "Where I'm Headed",
+      "content": [
+        "Scaling NUQYAN into a premier technology partner for innovative companies across MENA and beyond.",
+        "Building AI-native products that augment human creativity rather than replace it.",
+        "Contributing more substantially to open source, particularly in developer tooling and AI infrastructure.",
+        "Sharing knowledge through writing, speaking, and mentorship — lifting others as I climb."
+      ]
+    }
+  },
+  "projects": {
+    "hero": {
+      "title": "Projects",
+      "subtitle": "A curated collection of my professional work"
+    },
+    "filters": {
+      "all": "All Projects",
+      "categories": {
+        "web-app": "Web Applications",
+        "mobile-app": "Mobile Apps",
+        "desktop-app": "Desktop Apps",
+        "api": "APIs & Backend",
+        "ai-ml": "AI & Machine Learning",
+        "design": "Design & Branding",
+        "automation": "Automation",
+        "business-software": "Business Software",
+        "open-source": "Open Source"
+      },
+      "statuses": {
+        "completed": "Completed",
+        "in-progress": "In Progress",
+        "planned": "Planned",
+        "archived": "Archived"
+      },
+      "clear": "Clear Filters",
+      "results": "{count} project(s) found"
+    },
+    "projectCard": {
+      "viewDetails": "View Details",
+      "technologies": "Technologies",
+      "status": "Status",
+      "category": "Category",
+      "liveDemo": "Live Demo",
+      "sourceCode": "Source Code",
+      "private": "Private Repository"
+    },
+    "projectDetail": {
+      "overview": "Project Overview",
+      "problem": "The Problem",
+      "solution": "The Solution",
+      "architecture": "Technical Architecture",
+      "myRole": "My Role",
+      "features": "Key Features",
+      "technologies": "Technologies Used",
+      "links": "Links",
+      "gallery": "Project Gallery",
+      "relatedProjects": "Related Projects",
+      "backToProjects": "← Back to Projects",
+      "notFound": "Project not found",
+      "notFoundDescription": "The project you're looking for doesn't exist or has been removed."
+    },
+    "stats": {
+      "totalProjects": "Total Projects",
+      "completed": "Completed",
+      "inProgress": "In Progress",
+      "featured": "Featured",
+      "technologies": "Technologies"
+    }
+  },
+  "skills": {
+    "hero": {
+      "title": "Technical Skills",
+      "subtitle": "Technologies and domains I work with daily"
+    },
+    "categories": {
+      "frontend": "Frontend Development",
+      "backend": "Backend Development",
+      "database": "Database Engineering",
+      "ai-automation": "AI & Automation",
+      "devops": "DevOps & Infrastructure",
+      "cybersecurity": "Cybersecurity",
+      "design": "UI/UX & Graphic Design",
+      "business": "Business & Entrepreneurship"
+    },
+    "levels": {
+      "expert": "Expert",
+      "advanced": "Advanced",
+      "intermediate": "Intermediate",
+      "beginner": "Beginner"
+    },
+    "filters": {
+      "all": "All Skills",
+      "category": "Category",
+      "level": "Proficiency"
+    },
+    "legend": {
+      "expert": "Deep expertise, can architect and lead",
+      "advanced": "Strong practical experience, solves complex problems",
+      "intermediate": "Solid working knowledge, productive independently",
+      "beginner": "Learning, familiar with fundamentals"
+    },
+    "evidence": {
+      "projects": "Used in projects:",
+      "certifications": "Certifications:",
+      "years": "years experience"
+    }
+  },
+  "experience": {
+    "hero": {
+      "title": "Experience",
+      "subtitle": "My professional journey so far"
+    },
+    "timeline": {
+      "present": "Present",
+      "duration": "{start} — {end}",
+      "current": "{start} — Present",
+      "achievements": "Key Achievements",
+      "technologies": "Technologies",
+      "viewDetails": "View Details"
+    },
+    "categories": {
+      "full-time": "Full-time",
+      "freelance": "Freelance",
+      "founder": "Founder",
+      "internship": "Internship",
+      "volunteer": "Volunteer"
+    },
+    "currentRole": {
+      "label": "Current Role",
+      "company": "NUQYAN",
+      "position": "Founder & CEO",
+      "description": "Leading a digital agency and technology platform building custom software solutions for businesses across industries."
+    },
+    "stats": {
+      "totalYears": "Years of Experience",
+      "companies": "Companies",
+      "projects": "Projects Delivered",
+      "roles": "Roles Held"
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "Services",
+      "subtitle": "How I can help you and your business"
+    },
+    "categories": {
+      "development": "Development",
+      "design": "Design",
+      "ai": "AI & Automation",
+      "consulting": "Consulting"
+    },
+    "serviceCard": {
+      "features": "What's Included",
+      "process": "My Process",
+      "technologies": "Technologies",
+      "deliverables": "Deliverables",
+      "timeline": "Typical Timeline",
+      "startingFrom": "Starting from",
+      "getQuote": "Get a Quote",
+      "learnMore": "Learn More"
+    },
+    "process": {
+      "title": "How We Work Together",
+      "steps": [
+        {
+          "title": "Discovery",
+          "description": "Understanding your goals, constraints, and success criteria through deep conversation."
+        },
+        {
+          "title": "Strategy",
+          "description": "Defining scope, architecture, timeline, and technical approach with clear milestones."
+        },
+        {
+          "title": "Design & Prototype",
+          "description": "Creating visual designs, user flows, and interactive prototypes for validation."
+        },
+        {
+          "title": "Development",
+          "description": "Building with clean code, tests, and documentation — deployed incrementally."
+        },
+        {
+          "title": "Launch & Iterate",
+          "description": "Production deployment, monitoring, and continuous improvement based on real usage."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to Start?",
+      "description": "Every project is unique. Let's discuss your specific needs and create a tailored proposal.",
+      "button": "Start a Project"
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Get In Touch",
+      "subtitle": "Have a project in mind? Let's talk."
+    },
+    "form": {
+      "title": "Send a Message",
+      "description": "Fill out the form and I'll get back to you within 24-48 hours.",
+      "fields": {
+        "name": {
+          "label": "Your Name",
+          "placeholder": "John Doe"
+        },
+        "email": {
+          "label": "Email Address",
+          "placeholder": "john@example.com"
+        },
+        "subject": {
+          "label": "Subject",
+          "placeholder": "Project inquiry, collaboration, or just saying hi"
+        },
+        "message": {
+          "label": "Message",
+          "placeholder": "Tell me about your project, timeline, budget, or anything else relevant..."
+        }
+      },
+      "submit": "Send Message",
+      "submitting": "Sending...",
+      "success": "Thanks for reaching out! I'll respond soon.",
+      "error": "Something went wrong. Please try again or email me directly.",
+      "honeypot": "If you're human, leave this blank"
+    },
+    "info": {
+      "title": "Other Ways to Connect",
+      "email": {
+        "label": "Email",
+        "value": "hello@rayenmkadmini.com",
+        "description": "Best for project inquiries and formal communication"
+      },
+      "linkedin": {
+        "label": "LinkedIn",
+        "value": "linkedin.com/in/rayenmkadmini",
+        "description": "Professional network and updates"
+      },
+      "github": {
+        "label": "GitHub",
+        "value": "github.com/rayenmkadmini",
+        "description": "Open source and code samples"
+      },
+      "location": {
+        "label": "Location",
+        "value": "Tunisia",
+        "description": "Available for remote work worldwide"
+      },
+      "responseTime": {
+        "label": "Response Time",
+        "value": "24-48 hours",
+        "description": "Typical response during business days"
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked",
+      "questions": [
+        {
+          "question": "What's your typical project timeline?",
+          "answer": "It varies significantly based on scope. A simple landing page might take 2-3 weeks, while a full SaaS platform could take 3-6 months. I'll provide a detailed timeline after our discovery call."
+        },
+        {
+          "question": "Do you work with startups?",
+          "answer": "Absolutely. I've worked with early-stage startups and understand the constraints of limited resources and tight timelines. I can help with MVP development, technical strategy, and scaling."
+        },
+        {
+          "question": "What's your pricing model?",
+          "answer": "I offer both fixed-price (for well-defined scopes) and time-and-materials (for evolving projects). Retainer arrangements are available for ongoing work. Let's discuss what fits your situation."
+        },
+        {
+          "question": "Can you work with my existing team?",
+          "answer": "Yes. I can augment your team as a senior developer, technical lead, or architect. I'm comfortable jumping into existing codebases and collaborating with in-house teams."
+        },
+        {
+          "question": "Do you provide ongoing maintenance?",
+          "answer": "Yes, through retainer agreements. This includes monitoring, updates, security patches, feature enhancements, and technical support."
+        }
+      ]
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Rayen Mkadmini — Founder, Developer, AI Enthusiast",
+      "description": "Personal portfolio of Rayen Mkadmini — Founder & CEO of NUQYAN, Full-Stack Developer, AI & Automation Enthusiast, and Creative Technology Professional based in Tunisia.",
+      "keywords": "Rayen Mkadmini, Developer, Founder, Portfolio, NUQYAN, AI, Full-Stack, Tunisia, Software Engineer"
+    },
+    "about": {
+      "title": "About Rayen Mkadmini — Biography & Story",
+      "description": "Learn about Rayen Mkadmini's journey from graphic designer to technology founder. Professional biography, philosophy, and ambitions.",
+      "keywords": "Rayen Mkadmini biography, About Rayen Mkadmini, Software Developer story, NUQYAN founder"
+    },
+    "projects": {
+      "title": "Projects by Rayen Mkadmini — Portfolio",
+      "description": "Explore Rayen Mkadmini's professional projects: NUQYAN, DARKGYM, HAJJI SHOWROOM ERP, SMART TATAOUINE, BAC AI STUDIO, and more.",
+      "keywords": "Rayen Mkadmini projects, NUQYAN, DARKGYM, HAJJI ERP, SMART TATAOUINE, BAC AI STUDIO, Portfolio"
+    },
+    "skills": {
+      "title": "Technical Skills — Rayen Mkadmini",
+      "description": "Rayen Mkadmini's technical expertise: Frontend, Backend, Database, AI & Automation, DevOps, Cybersecurity, Design, and Business.",
+      "keywords": "Rayen Mkadmini skills, Technical skills, Full-Stack Developer skills, AI Developer skills"
+    },
+    "experience": {
+      "title": "Experience — Rayen Mkadmini",
+      "description": "Professional experience timeline of Rayen Mkadmini: Founder & CEO at NUQYAN, Graphic Design Lead, and more.",
+      "keywords": "Rayen Mkadmini experience, NUQYAN CEO, Professional experience, Career timeline"
+    },
+    "services": {
+      "title": "Services — Rayen Mkadmini",
+      "description": "Professional services by Rayen Mkadmini: Web Development, Full-Stack Applications, Business Software, AI Integration, UI/UX Design, and Consulting.",
+      "keywords": "Rayen Mkadmini services, Web Development services, AI Integration, UI/UX Design, Software Consulting"
+    },
+    "contact": {
+      "title": "Contact Rayen Mkadmini",
+      "description": "Get in touch with Rayen Mkadmini for project inquiries, collaborations, or professional opportunities. Based in Tunisia, available worldwide.",
+      "keywords": "Contact Rayen Mkadmini, Hire Rayen Mkadmini, Project inquiry, Freelance developer Tunisia"
+    },
+    "resume": {
+      "title": "Resume — Rayen Mkadmini",
+      "description": "Download or view the professional resume of Rayen Mkadmini, Founder & CEO of NUQYAN and full-stack developer.",
+      "keywords": "Rayen Mkadmini resume, Rayen Mkadmini CV, developer resume Tunisia"
+    },
+    "uses": {
+      "title": "Uses — Rayen Mkadmini",
+      "description": "The hardware, software, and development stack Rayen Mkadmini uses daily to build products.",
+      "keywords": "Rayen Mkadmini uses, development setup, tools and stack"
+    },
+    "privacy": {
+      "title": "Privacy Policy — Rayen Mkadmini",
+      "description": "Privacy policy for the personal website of Rayen Mkadmini. How information is collected, used, and protected.",
+      "keywords": "Rayen Mkadmini privacy policy, website privacy"
+    },
+    "blog": {
+      "title": "Blog — Rayen Mkadmini",
+      "description": "Articles and insights by Rayen Mkadmini on software development, artificial intelligence, and entrepreneurship.",
+      "keywords": "Rayen Mkadmini blog, software development articles, AI insights"
+    }
+  },
+  "resume": {
+    "hero": {
+      "title": "Resume / CV",
+      "subtitle": "Download my resume or view my professional profile online"
+    },
+    "download": {
+      "title": "Download PDF Resume",
+      "description": "Get the full details of my experience, skills, and education in a clean PDF format.",
+      "button": "Download Resume (PDF)"
+    },
+    "linkedin": {
+      "title": "View on LinkedIn",
+      "description": "See my complete professional history, recommendations, and connections.",
+      "button": "View LinkedIn Profile"
+    },
+    "github": {
+      "title": "View on GitHub",
+      "description": "Explore my open source projects, contributions, and code samples.",
+      "button": "View GitHub Profile"
+    },
+    "summary": {
+      "title": "Quick Summary",
+      "experience": "Experience",
+      "coreSkills": "Core Skills",
+      "highlightedProjects": "Highlighted Projects",
+      "experienceItems": [
+        "Founder & CEO at NUQYAN (2023–present)",
+        "Senior Full-Stack Developer (2020–2022)",
+        "Lead Graphic Designer (2018–2020)"
+      ],
+      "skillItems": [
+        "React, Next.js, TypeScript",
+        "Node.js, Python, PostgreSQL",
+        "AWS, Docker, CI/CD",
+        "AI/ML Integration, n8n",
+        "Figma, Adobe Creative Suite"
+      ],
+      "projectItems": [
+        "NUQYAN — Digital Agency & Tech Platform",
+        "DARKGYM — Gym Management System",
+        "HAJJI SHOWROOM ERP — Business Management",
+        "SMART TATAOUINE — Smart City Concept",
+        "BAC AI STUDIO — Educational AI"
+      ]
+    }
+  },
+  "uses": {
+    "hero": {
+      "title": "Uses",
+      "subtitle": "The tools, hardware, and software I use daily to build products"
+    },
+    "categoryDescription": "The {category} that power my daily workflow",
+    "viewDetails": "View Details",
+    "dotfiles": {
+      "title": "Dotfiles & Config",
+      "description": "My development environment configuration, shared publicly for reference",
+      "button": "View on GitHub"
+    },
+    "categories": {
+      "hardware": "Hardware",
+      "software": "Software",
+      "stack": "Development Stack",
+      "essentials": "Daily Essentials"
+    }
+  },
+  "privacy": {
+    "hero": {
+      "title": "Privacy Policy",
+      "lastUpdated": "Last updated"
+    },
+    "intro": {
+      "title": "1. Introduction",
+      "p1": "Welcome to the personal portfolio website of Rayen Mkadmini (\"I\", \"me\", \"my\"). This Privacy Policy explains how I collect, use, and protect your information when you visit this website.",
+      "p2": "By using this website, you agree to the collection and use of information in accordance with this policy."
+    },
+    "collect": {
+      "title": "2. Information I Collect",
+      "provideTitle": "2.1 Information You Provide",
+      "provideItems": [
+        "Name and email address when you submit the contact form",
+        "Message content you choose to send"
+      ],
+      "autoTitle": "2.2 Automatically Collected Information",
+      "autoItems": [
+        "IP address and browser information",
+        "Pages visited and time spent",
+        "Referring website",
+        "Device and operating system information"
+      ]
+    },
+    "use": {
+      "title": "3. How I Use Your Information",
+      "items": [
+        "To respond to your inquiries and messages",
+        "To improve the website experience",
+        "To analyze website traffic and usage patterns",
+        "To prevent spam and abuse",
+        "To comply with legal obligations"
+      ]
+    },
+    "cookies": {
+      "title": "4. Cookies and Tracking",
+      "intro": "This website uses minimal cookies and tracking:",
+      "essential": "Essential cookies: Required for the website to function (language preference, theme preference)",
+      "analytics": "Analytics cookies: Privacy-friendly analytics (no personal data collected)",
+      "outro": "You can disable cookies in your browser settings, though some features may not work correctly."
+    },
+    "thirdParty": {
+      "title": "5. Third-Party Services",
+      "intro": "This website may use the following third-party services:",
+      "items": [
+        "Vercel (hosting and analytics)",
+        "GitHub (social links and project references)",
+        "LinkedIn (social links)"
+      ],
+      "outro": "These services have their own privacy policies. I encourage you to review them."
+    },
+    "retention": {
+      "title": "6. Data Retention",
+      "p1": "Contact form submissions are retained for as long as necessary to respond to your inquiry, typically no longer than 12 months.",
+      "p2": "Analytics data is aggregated and anonymized, retained according to the analytics provider's policy."
+    },
+    "rights": {
+      "title": "7. Your Rights",
+      "intro": "Depending on your location, you may have the right to:",
+      "items": [
+        "Access your personal data",
+        "Request correction of inaccurate data",
+        "Request deletion of your data",
+        "Object to processing of your data",
+        "Request data portability"
+      ],
+      "outro": "To exercise these rights, contact me at"
+    },
+    "security": {
+      "title": "8. Security",
+      "p1": "I implement appropriate technical and organizational measures to protect your personal data against unauthorized access, alteration, disclosure, or destruction.",
+      "p2": "However, no method of transmission over the Internet or electronic storage is 100% secure."
+    },
+    "changes": {
+      "title": "9. Changes to This Policy",
+      "p1": "I may update this Privacy Policy from time to time. Changes will be posted on this page with an updated \"Last updated\" date.",
+      "p2": "I encourage you to review this policy periodically for any changes."
+    },
+    "contact": {
+      "title": "10. Contact",
+      "p": "If you have questions about this Privacy Policy, please contact me at:"
+    }
+  }
+}

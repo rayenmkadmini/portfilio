@@ -1,0 +1,132 @@
+{
+  "app": {
+    "name": "رايين مقداد",
+    "brandName": "RAYEN MKADMINI",
+    "tagline": "مؤسس ورئيس تنفيذي لشركة NUQYAN. مطور فول ستاك. محب للذكاء الاصطناعي والأتمتة. تقني إبداعي."
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "about": "عني",
+    "projects": "مشاريع",
+    "skills": "مهارات",
+    "experience": "خبرة",
+    "services": "خدمات",
+    "contact": "اتصال",
+    "resume": "سيرة ذاتية",
+    "blog": "مدونة",
+    "uses": "أدوات"
+  },
+  "actions": {
+    "viewProject": "شوف المشروع",
+    "viewDetails": "شوف التفاصيل",
+    "readMore": "اقرا المزيد",
+    "getInTouch": "تواصل معايا",
+    "sendMessage": "إبعث الرسالة",
+    "downloadCV": "حمل السيرة الذاتية",
+    "visitWebsite": "زر الموقع",
+    "viewOnGitHub": "شوف على GitHub",
+    "liveDemo": "ديمو مباشر",
+    "sourceCode": "الكود المصدري",
+    "filter": "صفي",
+    "clearFilters": "امسح التصفية",
+    "search": "دور",
+    "submit": "إبعث",
+    "loading": "تحميل...",
+    "learnMore": "اعرف أكثر"
+  },
+  "status": {
+    "completed": "مكتمل",
+    "inProgress": "قيد الإنجاز",
+    "planned": "مخطط",
+    "archived": "مؤرشف",
+    "featured": "مختار",
+    "private": "خاص",
+    "public": "عام"
+  },
+  "labels": {
+    "technologies": "التقنيات",
+    "features": "الخصائص",
+    "role": "دوري",
+    "category": "الصنف",
+    "status": "الحالة",
+    "duration": "المدة",
+    "location": "الموقع",
+    "company": "الشركة",
+    "position": "المنصب",
+    "achievements": "الإنجازات",
+    "description": "الوصف",
+    "problem": "المشكلة",
+    "solution": "الحل",
+    "architecture": "الهيكلية التقنية",
+    "links": "الروابط",
+    "images": "الصور",
+    "relatedProjects": "مشاريع مشابهة",
+    "contactInfo": "معلومات التواصل",
+    "socialLinks": "روابط التواصل",
+    "sendMeMessage": "إبعثلي رسالة",
+    "emailMe": "راسلني على الإيميل",
+    "followMe": "تابعني"
+  },
+  "form": {
+    "name": "الاسم",
+    "email": "الإيميل",
+    "subject": "الموضوع",
+    "message": "الرسالة",
+    "namePlaceholder": "اسمك",
+    "emailPlaceholder": "your@email.com",
+    "subjectPlaceholder": "علاش الموضوع؟",
+    "messagePlaceholder": "حكيلي على مشروعك...",
+    "nameRequired": "الاسم مطلوب",
+    "emailRequired": "الإيميل مطلوب",
+    "emailInvalid": "من فضلك دخل إيميل صحيح",
+    "subjectRequired": "الموضوع مطلوب",
+    "messageRequired": "الرسالة مطلوبة",
+    "messageMinLength": "الرسالة لازم تكون 50 حرف على الأقل",
+    "submitting": "نبعت...",
+    "success": "تبعثت الرسالة! نرد عليك قريباً.",
+    "error": "ما تمشاتش. ربي مجدداً أو راسلني مباشرة.",
+    "honeypot": "إذا كنت إنسان، سيب هكا فارغ"
+  },
+  "footer": {
+    "copyright": "© {year} رايين مقداد. كل الحقوق محفوظة.",
+    "privacy": "الخصوصية",
+    "terms": "شروط الاستعمال",
+    "builtWith": "مبني بـ Next.js، TypeScript و Tailwind CSS",
+    "explore": "استكشف",
+    "connect": "تواصل",
+    "location": "الموقع",
+    "contactForm": "فورم الاتصال",
+    "timezone": "الوقت",
+    "goBack": "رجوع"
+  },
+  "seo": {
+    "title": "رايين مقداد — مؤسس، مطور، محب للذكاء الاصطناعي",
+    "description": "البورتوفوليو الشخصي لرايين مقداد — مؤسس ورئيس تنفيذي لـ NUQYAN، مطور فول ستاك، محب للذكاء الاصطناعي والأتمتة، ومحترف تقني إبداعي.",
+    "keywords": "رايين مقداد، مطور، مؤسس، بورتوفوليو، NUQYAN، ذكاء اصطناعي، فول ستاك، تونس"
+  },
+  "notFound": {
+    "title": "الصفحة ماوجدتش",
+    "description": "سامحنا، ما لقيناش الصفحة اللي تبحث عليها.",
+    "backHome": "راجع للرئيسية"
+  },
+  "accessibility": {
+    "skipToContent": "طير للمحتوى الرئيسي",
+    "openMenu": "افتح قائمة التنقل",
+    "closeMenu": "سکر قائمة التنقل",
+    "changeLanguage": "بدل اللغة",
+    "currentLanguage": "اللغة الحالية: {language}",
+    "themeToggle": "بدل المظهر",
+    "loading": "تحميل المحتوى",
+    "imageDescription": "صورة: {description}"
+  },
+  "meta": {
+    "viewProject": "شوف المشروع: {title}",
+    "readArticle": "اقرا المقال: {title}",
+    "contactPage": "تواصل مع رايين مقداد",
+    "aboutPage": "على رايين مقداد",
+    "projectsPage": "مشاريع رايين مقداد",
+    "skillsPage": "مهارات رايين مقداد التقنية",
+    "experiencePage": "خبرة رايين مقداد المهنية",
+    "servicesPage": "خدمات رايين مقداد"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "hero": {
+    "title": "Get In Touch",
+    "subtitle": "Have a project in mind? Let's talk."
+  },
+  "form": {
+    "title": "Send a Message",
+    "description": "Fill out the form and I'll get back to you within 24-48 hours.",
+    "fields": {
+      "name": {
+        "label": "Your Name",
+        "placeholder": "John Doe"
+      },
+      "email": {
+        "label": "Email Address",
+        "placeholder": "john@example.com"
+      },
+      "subject": {
+        "label": "Subject",
+        "placeholder": "Project inquiry, collaboration, or just saying hi"
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Tell me about your project, timeline, budget, or anything else relevant..."
+      }
+    },
+    "submit": "Send Message",
+    "submitting": "Sending...",
+    "success": "Thanks for reaching out! I'll respond soon.",
+    "error": "Something went wrong. Please try again or email me directly.",
+    "honeypot": "If you're human, leave this blank"
+  },
+  "info": {
+    "title": "Other Ways to Connect",
+    "email": {
+      "label": "Email",
+      "value": "hello@rayenmkadmini.com",
+      "description": "Best for project inquiries and formal communication"
+    },
+    "linkedin": {
+      "label": "LinkedIn",
+      "value": "linkedin.com/in/rayenmkadmini",
+      "description": "Professional network and updates"
+    },
+    "github": {
+      "label": "GitHub",
+      "value": "github.com/rayenmkadmini",
+      "description": "Open source and code samples"
+    },
+    "location": {
+      "label": "Location",
+      "value": "Tunisia",
+      "description": "Available for remote work worldwide"
+    },
+    "responseTime": {
+      "label": "Response Time",
+      "value": "24-48 hours",
+      "description": "Typical response during business days"
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked",
+    "questions": [
+      {
+        "question": "What's your typical project timeline?",
+        "answer": "It varies significantly based on scope. A simple landing page might take 2-3 weeks, while a full SaaS platform could take 3-6 months. I'll provide a detailed timeline after our discovery call."
+      },
+      {
+        "question": "Do you work with startups?",
+        "answer": "Absolutely. I've worked with early-stage startups and understand the constraints of limited resources and tight timelines. I can help with MVP development, technical strategy, and scaling."
+      },
+      {
+        "question": "What's your pricing model?",
+        "answer": "I offer both fixed-price (for well-defined scopes) and time-and-materials (for evolving projects). Retainer arrangements are available for ongoing work. Let's discuss what fits your situation."
+      },
+      {
+        "question": "Can you work with my existing team?",
+        "answer": "Yes. I can augment your team as a senior developer, technical lead, or architect. I'm comfortable jumping into existing codebases and collaborating with in-house teams."
+      },
+      {
+        "question": "Do you provide ongoing maintenance?",
+        "answer": "Yes, through retainer agreements. This includes monitoring, updates, security patches, feature enhancements, and technical support."
+      }
+    ]
+  }
+}

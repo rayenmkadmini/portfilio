@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "title": "Projects",
+    "subtitle": "A curated collection of my professional work"
+  },
+  "filters": {
+    "all": "All Projects",
+    "categories": {
+      "web-app": "Web Applications",
+      "mobile-app": "Mobile Apps",
+      "desktop-app": "Desktop Apps",
+      "api": "APIs & Backend",
+      "ai-ml": "AI & Machine Learning",
+      "design": "Design & Branding",
+      "automation": "Automation",
+      "business-software": "Business Software",
+      "open-source": "Open Source"
+    },
+    "statuses": {
+      "completed": "Completed",
+      "in-progress": "In Progress",
+      "planned": "Planned",
+      "archived": "Archived"
+    },
+    "clear": "Clear Filters",
+    "results": "{count} project(s) found"
+  },
+  "projectCard": {
+    "viewDetails": "View Details",
+    "technologies": "Technologies",
+    "status": "Status",
+    "category": "Category",
+    "liveDemo": "Live Demo",
+    "sourceCode": "Source Code",
+    "private": "Private Repository"
+  },
+  "projectDetail": {
+    "overview": "Project Overview",
+    "problem": "The Problem",
+    "solution": "The Solution",
+    "architecture": "Technical Architecture",
+    "myRole": "My Role",
+    "features": "Key Features",
+    "technologies": "Technologies Used",
+    "links": "Links",
+    "gallery": "Project Gallery",
+    "relatedProjects": "Related Projects",
+    "backToProjects": "← Back to Projects",
+    "notFound": "Project not found",
+    "notFoundDescription": "The project you're looking for doesn't exist or has been removed."
+  },
+  "stats": {
+    "totalProjects": "Total Projects",
+    "completed": "Completed",
+    "inProgress": "In Progress",
+    "featured": "Featured",
+    "technologies": "Technologies"
+  }
+}

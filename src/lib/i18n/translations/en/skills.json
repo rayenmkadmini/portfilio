@@ -1,0 +1,38 @@
+{
+  "hero": {
+    "title": "Technical Skills",
+    "subtitle": "Technologies and domains I work with daily"
+  },
+  "categories": {
+    "frontend": "Frontend Development",
+    "backend": "Backend Development",
+    "database": "Database Engineering",
+    "ai-automation": "AI & Automation",
+    "devops": "DevOps & Infrastructure",
+    "cybersecurity": "Cybersecurity",
+    "design": "UI/UX & Graphic Design",
+    "business": "Business & Entrepreneurship"
+  },
+  "levels": {
+    "expert": "Expert",
+    "advanced": "Advanced",
+    "intermediate": "Intermediate",
+    "beginner": "Beginner"
+  },
+  "filters": {
+    "all": "All Skills",
+    "category": "Category",
+    "level": "Proficiency"
+  },
+  "legend": {
+    "expert": "Deep expertise, can architect and lead",
+    "advanced": "Strong practical experience, solves complex problems",
+    "intermediate": "Solid working knowledge, productive independently",
+    "beginner": "Learning, familiar with fundamentals"
+  },
+  "evidence": {
+    "projects": "Used in projects:",
+    "certifications": "Certifications:",
+    "years": "years experience"
+  }
+}

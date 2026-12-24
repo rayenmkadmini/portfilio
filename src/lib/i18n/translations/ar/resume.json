@@ -1,0 +1,46 @@
+{
+  "hero": {
+    "title": "السيرة الذاتية",
+    "subtitle": "حمّل سيرتي الذاتية أو اطّلع على ملفي المهني عبر الإنترنت"
+  },
+  "download": {
+    "title": "تحميل السيرة الذاتية PDF",
+    "description": "احصل على التفاصيل الكاملة لخبراتي ومهاراتي وتعليمي بتنسيق PDF أنيق.",
+    "button": "تحميل السيرة الذاتية (PDF)"
+  },
+  "linkedin": {
+    "title": "عرض على لينكد إن",
+    "description": "اطّلع على تاريخي المهني الكامل والتوصيات والعلاقات.",
+    "button": "عرض ملف لينكد إن"
+  },
+  "github": {
+    "title": "عرض على غيت هاب",
+    "description": "استكشف مشاريعي مفتوحة المصدر ومساهمات وأمثلة الكود.",
+    "button": "عرض ملف غيت هاب"
+  },
+  "summary": {
+    "title": "ملخص سريع",
+    "experience": "الخبرة",
+    "coreSkills": "المهارات الأساسية",
+    "highlightedProjects": "مشاريع بارزة",
+    "experienceItems": [
+      "مؤسس ومدير تنفيذي في NUQYAN (2023–حتى الآن)",
+      "مطور Full-Stack أول (2020–2022)",
+      "قائد مصمم جرافيك (2018–2020)"
+    ],
+    "skillItems": [
+      "React، Next.js، TypeScript",
+      "Node.js، Python، PostgreSQL",
+      "AWS، Docker، CI/CD",
+      "تكامل AI/ML، n8n",
+      "Figma، Adobe Creative Suite"
+    ],
+    "projectItems": [
+      "NUQYAN — وكالة رقمية ومنصة تقنية",
+      "DARKGYM — نظام إدارة صالات رياضية",
+      "HAJJI SHOWROOM ERP — إدارة أعمال",
+      "SMART TATAOUINE — مفهوم مدينة ذكية",
+      "BAC AI STUDIO — ذكاء اصطناعي تعليمي"
+    ]
+  }
+}

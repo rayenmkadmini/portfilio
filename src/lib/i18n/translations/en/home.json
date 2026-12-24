@@ -1,0 +1,86 @@
+{
+  "hero": {
+    "greeting": "Hello, I'm",
+    "name": "Rayen Mkadmini",
+    "titles": [
+      "Founder & CEO of NUQYAN",
+      "Full-Stack Developer",
+      "AI & Automation Enthusiast",
+      "Creative Technologist"
+    ],
+    "description": "I build digital products, platforms, and experiences that solve real problems. From concept to deployment, I craft technology that matters.",
+    "cta": {
+      "primary": "View My Work",
+      "secondary": "Get In Touch"
+    },
+    "scrollIndicator": "Scroll to explore"
+  },
+  "featuredProjects": {
+    "title": "Featured Projects",
+    "subtitle": "A selection of my recent and most impactful work",
+    "viewAll": "View All Projects"
+  },
+  "capabilities": {
+    "title": "Core Capabilities",
+    "subtitle": "What I bring to every project",
+    "items": [
+      {
+        "title": "Full-Stack Development",
+        "description": "End-to-end web applications with modern frameworks and scalable architecture"
+      },
+      {
+        "title": "AI Integration & Automation",
+        "description": "LLM-powered features, intelligent workflows, and custom AI solutions"
+      },
+      {
+        "title": "Business Software",
+        "description": "ERP systems, management platforms, and SaaS products for real businesses"
+      },
+      {
+        "title": "UI/UX & Graphic Design",
+        "description": "User-centered design, brand identity, and pixel-perfect interfaces"
+      },
+      {
+        "title": "DevOps & Cloud Infrastructure",
+        "description": "CI/CD pipelines, containerization, and cloud-native deployments"
+      },
+      {
+        "title": "Technical Leadership",
+        "description": "Team building, architecture decisions, and product strategy"
+      }
+    ]
+  },
+  "achievements": {
+    "title": "Selected Achievements",
+    "subtitle": "Milestones and recognition",
+    "stats": [
+      {
+        "value": "6+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "20+",
+        "label": "Projects Delivered"
+      },
+      {
+        "value": "1",
+        "label": "Company Founded"
+      },
+      {
+        "value": "100%",
+        "label": "Client Satisfaction"
+      }
+    ]
+  },
+  "experience": {
+    "title": "Professional Journey",
+    "subtitle": "Where I've been and what I've built",
+    "viewAll": "View Full Experience"
+  },
+  "contactCTA": {
+    "title": "Let's Build Something Great",
+    "description": "Have a project in mind? I'm always open to discussing new opportunities, interesting problems, or just having a chat about technology.",
+    "button": "Start a Conversation",
+    "email": "hello@rayenmkadmini.com"
+  }
+}

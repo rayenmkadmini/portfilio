@@ -1,0 +1,33 @@
+{
+  "hero": {
+    "title": "Expérience",
+    "subtitle": "Mon parcours professionnel jusqu'à présent"
+  },
+  "timeline": {
+    "present": "Présent",
+    "duration": "{start} — {end}",
+    "current": "{start} — Présent",
+    "achievements": "Réalisations Clés",
+    "technologies": "Technologies",
+    "viewDetails": "Voir les Détails"
+  },
+  "categories": {
+    "full-time": "Temps Plein",
+    "freelance": "Freelance",
+    "founder": "Fondateur",
+    "internship": "Stage",
+    "volunteer": "Bénévolat"
+  },
+  "currentRole": {
+    "label": "Rôle Actuel",
+    "company": "NUQYAN",
+    "position": "Fondateur & CEO",
+    "description": "Dirige une agence digitale et une plateforme technologique construisant des solutions logicielles sur mesure pour les entreprises de tous secteurs."
+  },
+  "stats": {
+    "totalYears": "Années d'Expérience",
+    "companies": "Entreprises",
+    "projects": "Projets Livrés",
+    "roles": "Rôles Occupés"
+  }
+}
