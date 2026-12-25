@@ -1,11 +1,12 @@
-# NEXT ACTION — OWNER-AUTHORIZED PREVIEW DEPLOY
+# NEXT ACTION — PUSH `fix/vercel-react19-deps` & VERIFY VERCEL PREVIEW
 
-**Phase 8 Verdict**: **BLOCKED** (local engineering 100% green; external Preview deploy & Lighthouse await owner authorization and credentials).
+Root cause of Vercel `ERESOLVE` is **fixed locally** on branch `fix/vercel-react19-deps`:
+- Upgraded `@testing-library/react` (`14.3.1` → `16.3.3`) and added `@testing-library/dom@10.4.2`
+- Clean `npm ci` exits **0** with NO `--force` and NO `--legacy-peer-deps`
+- Zero React peer conflicts (`npm ls` exit **0**)
+- Preserved user's unstaged edit in `src/app/[locale]/resume/page.tsx`
 
-## Steps Once Owner Approves
-1. Commit the working tree cleanly on a feature/release branch and link the repo to Vercel (`vercel link`).
-2. Add Preview-only env vars (`RESEND_API_KEY`, `CONTACT_FROM_EMAIL`, `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`).
-3. Deploy **Preview only** (`vercel deploy`, NOT `--prod`). Record Preview URL and deployment ID in `PREVIEW_DEPLOYMENT_EVIDENCE.md`.
-4. Run Lighthouse (EN/AR desktop & mobile) against Preview and record actual scores in `LIGHTHOUSE_REPORT.md`.
-5. Verify live security headers (`curl -I`), `/api/contact` rate limiting, and one authorized test email.
-6. Fix any reproducible Preview-only issues, re-run full local gates, then ask owner for explicit Production promotion approval.
+## Next Steps (Owner Approval Required)
+1. Review `git diff package.json package-lock.json` and commit/push `fix/vercel-react19-deps` (without overwriting `src/app/[locale]/resume/page.tsx` unless desired).
+2. Confirm a real Vercel **Preview** deployment completes `npm install` and `next build` cleanly.
+3. Add Preview-only env vars (`RESEND_API_KEY`, `CONTACT_FROM_EMAIL`, `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`) and run Lighthouse + authorized test email check.
